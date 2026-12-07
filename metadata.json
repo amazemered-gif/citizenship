@@ -1,0 +1,6 @@
+{
+  "name": "SuomiKoe",
+  "description": "A polished, friendly study companion for the Finnish citizenship test with topic practice, timed mock exams, question reviews, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

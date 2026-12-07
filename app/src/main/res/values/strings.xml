@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SuomiKoe</string>
+    <string name="home_title">Moi! Ready to practice?</string>
+    <string name="home_subtitle">Prepare for the Finnish citizenship test with bite-sized questions and official topics.</string>
+    <string name="start_practice">Start practice</string>
+    <string name="continue_learning">Continue learning</string>
+    <string name="mock_exam">Full Mock Exam</string>
+    <string name="mock_exam_desc">20 questions · 30 minutes timed</string>
+    <string name="topics_title">Practice by topic</string>
+    <string name="recent_results_title">Recent results</string>
+    <string name="saved_questions_title">Saved questions</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_topics">Topics</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_stats">Stats</string>
+    <string name="bookmark_question">Bookmark question</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="finish_exam">Finish Exam</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="retry_missed">Retry missed questions</string>
+    <string name="start_new_session">New practice session</string>
+</resources>
