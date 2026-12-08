@@ -49,54 +49,7 @@ The built-in `QuestionBank` includes **30 bilingual questions** across 5 officia
 
 ---
 
-## Tech Stack & Architecture
 
-SuomiKoe follows an **MVVM** architecture with unidirectional state flow (`StateFlow` + `ViewModel`):
-
-- **Language:** Kotlin (`2.2.10`), Java 11 bytecode target
-- **UI:** Jetpack Compose, Material Design 3 (`SuomiKoeTheme` Nordic light & dark color schemes), Edge-to-Edge display
-- **State & Concurrency:** `ViewModel`, Kotlin Coroutines & `StateFlow`
-- **Local Storage:** Room (`2.7.0`) with KSP
-- **Networking & Feed Parsing:** OkHttp (`4.10.0`) + Android `XmlPullParser`
-- **Testing:** JUnit 4, Robolectric (`4.16.1`), `kotlinx-coroutines-test`
-- **Min / Compile / Target SDK:** `minSdk = 24`, `compileSdk = 36`, `targetSdk = 36`
-
-### Project Structure
-
-```text
-app/src/main/java/com/example/
-├── MainActivity.kt                  # App entry point (edge-to-edge + SuomiKoeTheme)
-├── data/
-│   ├── db/
-│   │   ├── AppDatabase.kt           # Room database definition
-│   │   ├── Dao.kt                   # DAOs for bookmarks, results, and stats
-│   │   └── Entity.kt                # Room entities
-│   ├── model/
-│   │   ├── MigriNewsItem.kt         # News item model
-│   │   └── Question.kt              # Topic, Question, ExamMode, ExamSession, ExamResult
-│   └── repository/
-│       ├── AppRepository.kt         # Room data repository
-│       ├── MigriNewsRepository.kt   # Migri RSS parser, article summary fetcher & cache
-│       └── QuestionBank.kt          # Bilingual civic question bank
-└── ui/
-    ├── MainApp.kt                   # Root navigation & bottom bar scaffold
-    ├── components/
-    │   ├── CommonComponents.kt      # Nordic cards, buttons, OptionCard, progress bars
-    │   └── FlashcardComponent.kt    # Swipeable & 3D flippable flashcard deck
-    ├── screens/
-    │   ├── LoadingScreen.kt         # Splash / loading screen (min 3s display)
-    │   ├── HomeScreen.kt            # Home dashboard, Migri news list & summary panel
-    │   ├── TopicsScreen.kt          # Topic modules (Quiz & Flashcards)
-    │   ├── SavedQuestionsScreen.kt  # Bookmarked questions manager & practice
-    │   ├── StatsScreen.kt           # Readiness score, streaks & history
-    │   ├── ExamScreen.kt            # Quiz & Flashcard session screen
-    │   └── ResultsScreen.kt         # Score summary & detailed question review
-    ├── theme/                       # Material 3 colors, theme, and typography
-    └── viewmodel/
-        └── ExamViewModel.kt         # Central app & exam state management
-```
-
----
 
 ## Permissions
 
