@@ -50,37 +50,4 @@ The built-in `QuestionBank` includes **30 bilingual questions** across 5 officia
 ---
 
 
-
-## Permissions
-
-Declared in `app/src/main/AndroidManifest.xml`:
-- `android.permission.INTERNET` — Fetch live Migri RSS feeds and article summaries.
-- `android.permission.ACCESS_NETWORK_STATE` — Network availability support.
-
----
-
-## Getting Started
-
-### Prerequisites
-- Android Studio (with Android SDK 36 installed) or Gradle CLI
-- JDK 11 or newer
-
-### Build the App
-```bash
-./gradlew assembleDebug
-```
-*(Or `gradle assembleDebug` if using a system-installed Gradle.)*
-
-### Run Unit Tests (Robolectric)
-```bash
-./gradlew :app:testDebugUnitTest
-```
-
-Unit tests in `app/src/test/java/com/example/ExampleRobolectricTest.kt` verify:
-- App resource strings
-- Question bank topic coverage and mock exam generation
-- Minimum loading screen duration (`>= 3000ms`)
-- Bilingual selector label behavior (`FI` / `EN`)
-- Migri citizenship news structure and URLs
-- Option selection, switching, and unclicking behavior
-- Expanded news summary panel open/dismiss flow and fallback summary handling
+Download and share the feedback.
